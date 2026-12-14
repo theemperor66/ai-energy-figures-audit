@@ -40,7 +40,7 @@ for s in 00_fetch_data 02_reanalyse_fischer 03_codecarbon_version_drift 04_audit
 
 The scripts need internet access for 00 (GitHub), 03 (PyPI, about 20 MB) and, if the cache is empty, 07. A full run takes a few minutes. They write to
 `analysis/*.json|csv` (intermediate) and to `src/fig/` and are deterministic (fixed seeds): the text outputs (`macros_*.tex`, `table_*.tex`) are
-byte-identical to the ones in this repository, PDFs differ only in their embedded creation date.
+byte-identical to the ones in this repository. The PDF figures carry a creation timestamp, so they are not byte-identical, but their text content is.
 Script 03 stops at CodeCarbon 3.3.3, the newest release when the paper was written, so later releases do not change the results.
 Script 01 writes a new dated snapshot and is optional, because scripts 04 and 06 read the 2026-12-13 file.
 
@@ -50,4 +50,4 @@ One workstation and one tracker version (start paper), one platform on one day (
 
 ## Licence
 
-Code: MIT (`LICENSE`). Data: see above.
+Code: MIT (`LICENSE`). The data file under `analysis/data/` is not covered by it, see "Data" above.
