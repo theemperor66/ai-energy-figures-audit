@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+
+# third-party data: downloaded by analysis/00_fetch_data.py, not redistributed
+analysis/data/imagenet_*.csv
+analysis/data/ollama_*.csv
+analysis/data/old_logs/
+analysis/data/codecarbon_wheels/
+
+# intermediate files written by the scripts
+analysis/*.json
+analysis/*.csv

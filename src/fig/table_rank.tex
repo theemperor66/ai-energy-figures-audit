@@ -1,0 +1,14 @@
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Difference on the meter [\%] & \multicolumn{2}{c}{Vision, GPU} & \multicolumn{2}{c}{Vision, CPU} & \multicolumn{2}{c}{Language, GPU} & pairs\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+ & tracker & meter & tracker & meter & tracker & meter & \\
+\midrule
+<2 & 56 & 57 & 56 & 69 & 63 & 67 & 73\\
+2--5 & 82 & 84 & 84 & 93 & 93 & 93 & 83\\
+5--10 & 93 & 99 & 84 & 96 & 98 & 98 & 170\\
+10--20 & 100 & 100 & 85 & 99 & 98 & 100 & 280\\
+20--40 & 100 & 100 & 88 & 100 & 100 & 100 & 498\\
+>40 & 100 & 100 & 100 & 100 & 100 & 100 & 3216\\
+\bottomrule
+\end{tabular}
